@@ -1,0 +1,83 @@
+.treks-skeleton {
+  width: 100%;
+  padding: 1rem 2rem;
+  background: #ffffff;
+}
+
+.treks-skeleton-container {
+  max-width: 1260px !important;
+  margin: 0 auto;
+}
+
+.treks-skeleton-header {
+  margin-bottom: 1rem;
+}
+
+.treks-skeleton-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.treks-skeleton-filters {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.treks-skeleton-cta {
+  display: flex;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.treks-skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.treks-skeleton-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.1rem;
+  display: grid;
+  gap: 0.55rem;
+  background: #ffffff;
+}
+
+.treks-skeleton-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+@media (max-width: 1024px) {
+  .treks-skeleton {
+    padding: 2rem 1.5rem;
+  }
+
+  .treks-skeleton-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .treks-skeleton {
+    padding: 2rem 1rem;
+  }
+
+  .treks-skeleton-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .treks-skeleton-cta {
+    justify-content: flex-start;
+  }
+}
+

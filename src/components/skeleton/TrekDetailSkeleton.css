@@ -1,0 +1,106 @@
+.trekdetail-skeleton__heroMedia {
+  border-radius: 0;
+}
+
+.trekdetail-skeleton__dots {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trekdetail-skeleton__specIcon {
+  border-radius: 10px;
+}
+
+.trekdetail-skeleton__specText {
+  display: grid;
+  align-content: start;
+}
+
+.trekdetail-skeleton__block {
+  display: grid;
+  gap: 10px;
+}
+
+.trekdetail-skeleton__paras {
+  margin-top: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+.trekdetail-skeleton__highlight {
+  margin-top: 14px;
+}
+
+.trekdetail-skeleton__highlightIcon {
+  border-radius: 10px;
+}
+
+.trekdetail-skeleton__highlightText {
+  flex: 1;
+}
+
+.trekdetail-skeleton__image {
+  margin-top: 14px;
+  border-radius: 16px;
+}
+
+.trekdetail-skeleton__timelineHead {
+  display: grid;
+  gap: 10px;
+}
+
+.trekdetail-skeleton__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.trekdetail-skeleton__list {
+  margin-top: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.trekdetail-skeleton__tip {
+  margin-top: 12px;
+}
+
+.trekdetail-skeleton__faqItem {
+  padding: 12px 12px;
+}
+
+.trekdetail-skeleton__faqRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.trekdetail-skeleton__photo {
+  border-radius: 14px;
+}
+
+.trekdetail-skeleton__feeCard .skeleton {
+  border-radius: 10px;
+}
+
+.trekdetail-skeleton__feePrice {
+  margin-top: 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.trekdetail-skeleton__feeLinks {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 10px;
+}
+
+.trekdetail-skeleton__bookbar .skeleton-button {
+  border-radius: 999px;
+}
+

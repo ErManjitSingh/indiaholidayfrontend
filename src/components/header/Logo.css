@@ -1,0 +1,28 @@
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-link {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.logo-link:hover {
+  transform: scale(1.05);
+}
+
+.logo-image {
+  width: auto;
+  object-fit: contain;
+  display: block;
+  height: 3rem;
+}
+
+@media (max-width: 520px) {
+  .logo-image {
+    height: 2.4rem;
+  }
+}

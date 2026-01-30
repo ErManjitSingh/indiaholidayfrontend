@@ -1,0 +1,48 @@
+.support-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #ff6b35;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.support-button:hover {
+  background-color: #e55a2b;
+}
+
+.support-icon {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: white;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.support-text {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .support-button {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+}

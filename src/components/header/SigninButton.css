@@ -1,0 +1,36 @@
+.signin-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #ff6b35;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.signin-button:hover {
+  background-color: #e55a2b;
+}
+
+.signin-icon {
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+.signin-text {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .signin-button {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+}

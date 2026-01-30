@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+    opacity: 0;
+  }
+  
+  .delay-100 {
+    animation-delay: 0.1s;
+  }
+  
+  .delay-200 {
+    animation-delay: 0.2s;
+  }
+  
+  .delay-300 {
+    animation-delay: 0.3s;
+  }
+  
+  .delay-400 {
+    animation-delay: 0.4s;
+  }
+  
+  .delay-500 {
+    animation-delay: 0.5s;
+  }
+  
+  .delay-700 {
+    animation-delay: 0.7s;
+  }
+  
+  .delay-1000 {
+    animation-delay: 1s;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-gradient-text {
+    color: white;
+    position: relative;
+    background-size: 200% 200%;
+    animation: gradientShift 3s ease infinite, textGlow 3s ease infinite;
+    text-shadow: 
+      0 0 10px currentColor,
+      0 0 20px currentColor,
+      0 0 30px currentColor,
+      0 0 40px currentColor;
+  }
+
+  @keyframes textGlow {
+    0%, 100% {
+      filter: drop-shadow(0 0 15px rgba(255, 0, 128, 0.8)) drop-shadow(0 0 25px rgba(255, 140, 0, 0.6));
+    }
+    25% {
+      filter: drop-shadow(0 0 15px rgba(255, 140, 0, 0.8)) drop-shadow(0 0 25px rgba(255, 215, 0, 0.6));
+    }
+    50% {
+      filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.8)) drop-shadow(0 0 25px rgba(50, 205, 50, 0.6));
+    }
+    75% {
+      filter: drop-shadow(0 0 15px rgba(0, 191, 255, 0.8)) drop-shadow(0 0 25px rgba(147, 112, 219, 0.6));
+    }
+  }
+
+  @keyframes gradientShift {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}
+
+/*
+  Havana Display (LOCAL FILES)
+  Put these files in: /public/fonts/
+    - HavanaDisplay-Regular.woff2 (recommended)
+    - HavanaDisplay-Regular.woff  (optional)
+    - HavanaDisplay-Regular.ttf   (optional)
+    - HavanaDisplay-Bold.woff2    (optional)
+    - HavanaDisplay-Bold.woff     (optional)
+    - HavanaDisplay-Bold.ttf      (optional)
+
+  If your files have different names, rename them to match the above,
+  or update the URLs below.
+*/
+
+@font-face {
+  font-family: "Havana Display";
+  src:
+    url("/fonts/HavanaDisplay-Regular.woff2") format("woff2"),
+    url("/fonts/HavanaDisplay-Regular.woff") format("woff"),
+    url("/fonts/HavanaDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Havana Display";
+  src:
+    url("/fonts/HavanaDisplay-Bold.woff2") format("woff2"),
+    url("/fonts/HavanaDisplay-Bold.woff") format("woff"),
+    url("/fonts/HavanaDisplay-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  font-family: "Havana Display", Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #213547;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  min-height: 100vh;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+  position: relative;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: #213547;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}

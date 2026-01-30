@@ -1,0 +1,111 @@
+.maintenance-marquee {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1001;
+  width: 100%;
+  max-width: 100vw;
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c5a 50%, #ff6b35 100%);
+  background-size: 200% 100%;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+  overflow: hidden;
+  animation: marquee-gradient 3s ease-in-out infinite;
+}
+
+@keyframes marquee-gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.maintenance-marquee__content {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 0;
+  white-space: nowrap;
+  animation: marquee-scroll 15s linear infinite;
+  will-change: transform;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+.maintenance-marquee__icon {
+  font-size: 18px;
+  display: inline-flex;
+  align-items: center;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+  animation: icon-pulse 2s ease-in-out infinite;
+}
+
+@keyframes icon-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.9;
+  }
+}
+
+.maintenance-marquee__text {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Pause animation on hover for better readability */
+.maintenance-marquee:hover .maintenance-marquee__content {
+  animation-play-state: paused;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .maintenance-marquee__content {
+    gap: 16px;
+    padding: 10px 0;
+    animation-duration: 12s;
+  }
+
+  .maintenance-marquee__text {
+    font-size: 12px;
+    letter-spacing: 0.3px;
+  }
+
+  .maintenance-marquee__icon {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .maintenance-marquee__content {
+    gap: 12px;
+    padding: 8px 0;
+    animation-duration: 10s;
+  }
+
+  .maintenance-marquee__text {
+    font-size: 11px;
+  }
+
+  .maintenance-marquee__icon {
+    font-size: 14px;
+  }
+}

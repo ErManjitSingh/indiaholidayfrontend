@@ -1,0 +1,102 @@
+/*
+  Havana Display (LOCAL FILES)
+  Put these files in: /public/fonts/
+    - HavanaDisplay-Regular.woff2 (recommended)
+    - HavanaDisplay-Regular.woff  (optional)
+    - HavanaDisplay-Regular.ttf   (optional)
+    - HavanaDisplay-Bold.woff2    (optional)
+    - HavanaDisplay-Bold.woff     (optional)
+    - HavanaDisplay-Bold.ttf      (optional)
+
+  If your files have different names, rename them to match the above,
+  or update the URLs below.
+*/
+
+@font-face {
+  font-family: "Havana Display";
+  src:
+    url("/fonts/HavanaDisplay-Regular.woff2") format("woff2"),
+    url("/fonts/HavanaDisplay-Regular.woff") format("woff"),
+    url("/fonts/HavanaDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Havana Display";
+  src:
+    url("/fonts/HavanaDisplay-Bold.woff2") format("woff2"),
+    url("/fonts/HavanaDisplay-Bold.woff") format("woff"),
+    url("/fonts/HavanaDisplay-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  font-family: "Havana Display", Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #213547;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  min-height: 100vh;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: #213547;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}

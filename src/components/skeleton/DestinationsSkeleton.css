@@ -1,0 +1,242 @@
+.destinations-skeleton {
+  width: 100%;
+  padding: 4rem 2rem;
+  background-color: #ffffff;
+}
+
+.destinations-skeleton-container {
+  max-width: 1260px !important;
+  margin: 0 auto;
+}
+
+.destinations-skeleton-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+.destinations-skeleton-headerActions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.skeleton-title {
+  border-radius: 4px;
+}
+
+.skeleton-subtitle {
+  border-radius: 4px;
+}
+
+.skeleton-subtitle-spacing {
+  margin-top: 0.75rem;
+}
+
+.destinations-skeleton-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 2.8fr;
+  gap: 1.2rem;
+  align-items: start;
+}
+
+/* Feature Card Skeleton */
+.destinations-skeleton-featureCard {
+  position: relative;
+  height: 326px; /* 20% reduced from 408px */
+  border-radius: 18px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.skeleton-feature-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+}
+
+.destinations-skeleton-featureContent {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2;
+}
+
+.skeleton-feature-title {
+  border-radius: 4px;
+}
+
+.skeleton-feature-subtitle {
+  border-radius: 4px;
+}
+
+.skeleton-feature-subtitle-1 {
+  margin-top: 10px;
+}
+
+.skeleton-feature-subtitle-2 {
+  margin-top: 6px;
+}
+
+.skeleton-feature-footer {
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.skeleton-dot-active {
+  border-radius: 999px;
+}
+
+.destinations-skeleton-dots {
+  position: absolute;
+  left: 16px;
+  bottom: 12px;
+  display: flex;
+  gap: 6px;
+  z-index: 3;
+}
+
+/* Grid Skeleton */
+.destinations-skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.1rem;
+  width: 100%;
+}
+
+.destinations-skeleton-tile {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.skeleton-tile-image {
+  border-radius: 18px;
+}
+
+.destinations-skeleton-tileContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 2;
+}
+
+.skeleton-tile-title {
+  border-radius: 4px;
+}
+
+.destinations-skeleton-tileActions {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 0.5rem;
+  z-index: 3;
+}
+
+.skeleton-tile-btn {
+  flex: 1;
+  border-radius: 10px;
+}
+
+@media (max-width: 1200px) {
+  .destinations-skeleton-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .destinations-skeleton-featureCard {
+    height: 288px; /* 20% reduced from 360px */
+  }
+
+  .destinations-skeleton-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skeleton-tile-image {
+    height: 288px !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .destinations-skeleton {
+    padding: 3rem 1.5rem;
+  }
+
+  .destinations-skeleton-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .destinations-skeleton-headerActions {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 768px) {
+  .destinations-skeleton {
+    padding: 2.5rem 1rem;
+  }
+
+  .skeleton-title {
+    width: 200px !important;
+    height: 32px !important;
+  }
+
+  .skeleton-subtitle {
+    width: 250px !important;
+    height: 18px !important;
+  }
+
+  .destinations-skeleton-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .destinations-skeleton-headerActions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .destinations-skeleton-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destinations-skeleton-featureCard {
+    height: 256px; /* 20% reduced from 320px */
+  }
+
+  .skeleton-tile-image {
+    height: 256px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .destinations-skeleton {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .skeleton-title {
+    width: 180px !important;
+    height: 28px !important;
+  }
+
+  .skeleton-subtitle {
+    width: 220px !important;
+    height: 16px !important;
+  }
+}

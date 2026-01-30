@@ -1,0 +1,554 @@
+.treks {
+  width: 100%;
+  padding: 1rem 2rem;
+  background: #ffffff;
+}
+
+.treks-container {
+  max-width: 1260px !important;
+  margin: 0 auto;
+}
+
+.treks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.treks-header--grid {
+  margin-bottom: 1rem;
+}
+
+.treks-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.treks-filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.treks-filter {
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #0f172a;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.treks-filter:hover {
+  border-color: rgba(255, 107, 53, 0.35);
+  transform: translateY(-1px);
+}
+
+.treks-filter.active {
+  background: rgba(255, 107, 53, 0.12);
+  border-color: rgba(255, 107, 53, 0.35);
+  color: #9a3412;
+}
+
+.treks-cta {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.treks-cta-button {
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 107, 53, 0.25);
+  background: rgba(255, 107, 53, 0.10);
+  color: #9a3412;
+  font-weight: 900;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.treks-cta-button:hover {
+  background: #ff6b35;
+  border-color: #ff6b35;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.treks-cta-primary {
+  background: rgba(255, 107, 53, 0.16);
+}
+
+.treks-cta-secondary {
+  background: #ffffff;
+}
+
+.treks-arrows {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.treks-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid #e2e8f0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f172a;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-shrink: 0;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  padding: 0;
+}
+
+.treks-arrow-icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.treks-arrow:hover {
+  background: #ff6b35;
+  border-color: #ff6b35;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.treks-arrow:active {
+  transform: translateY(0);
+}
+
+.treks-arrow:focus-visible {
+  outline: 3px solid rgba(255, 107, 53, 0.35);
+  outline-offset: 3px;
+}
+
+.treks-arrow:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  background: white;
+  border-color: #e2e8f0;
+  color: #64748b;
+}
+
+.treks-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 0.6rem 0;
+  letter-spacing: -0.5px;
+}
+
+.treks-subtitle {
+  font-size: 1.05rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.treks-slider {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+  padding-bottom: 1rem;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x proximity;
+}
+
+.treks-slider::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.trek-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.1rem;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.treks-slider .trek-card {
+  flex: 0 0 calc((100% - 3.75rem) / 4);
+  min-width: 240px;
+  scroll-snap-align: start;
+}
+
+.treks-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.trek-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 107, 53, 0.35);
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.10);
+}
+
+.trek-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.trek-number {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #0f172a;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.trek-badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.trek-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.trek-badge-moderate {
+  background: rgba(59, 130, 246, 0.12);
+  border-color: rgba(59, 130, 246, 0.28);
+  color: #1d4ed8;
+}
+
+.trek-badge-one-day {
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.28);
+  color: #065f46;
+}
+
+.trek-badge-difficult {
+  background: rgba(255, 107, 53, 0.12);
+  border-color: rgba(255, 107, 53, 0.28);
+  color: #9a3412;
+}
+
+.trek-name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin: 0 0 0.4rem 0;
+  color: #0f172a;
+  letter-spacing: -0.2px;
+}
+
+.trek-place {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 0.6rem;
+}
+
+.trek-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #475569;
+  margin: 0;
+}
+
+.trek-actions {
+  margin-top: 0.9rem;
+  display: flex;
+  gap: 0.6rem;
+}
+
+.trek-details-button {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 107, 53, 0.25);
+  background: rgba(255, 107, 53, 0.10);
+  color: #9a3412;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.trek-details-link {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trek-details-button:hover {
+  background: #ff6b35;
+  border-color: #ff6b35;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.trek-details-button:active {
+  transform: translateY(0);
+}
+
+.trek-details-button:focus-visible {
+  outline: 3px solid rgba(255, 107, 53, 0.35);
+  outline-offset: 3px;
+}
+
+.trek-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 9999;
+}
+
+.trek-modal {
+  width: min(680px, 100%);
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.25);
+  overflow: hidden;
+}
+
+.trek-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.trek-modal-title {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 0;
+}
+
+.trek-modal-subtitle {
+  margin-top: 0.25rem;
+  color: #475569;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.trek-modal-close {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  color: #0f172a;
+}
+
+.trek-modal-close:hover {
+  background: #f8fafc;
+}
+
+.trek-modal-body {
+  padding: 1rem 1.1rem 1.2rem;
+}
+
+.trek-modal-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.trek-modal-description {
+  margin: 0;
+  color: #334155;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.treks-load-more {
+  margin-top: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.treks-load-more-button {
+  padding: 0.85rem 1.2rem;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 107, 53, 0.25);
+  background: #ff6b35;
+  color: #ffffff;
+  font-weight: 900;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  position: relative;
+  overflow: hidden;
+  animation: treksLoadMorePulse 2.4s ease-in-out infinite;
+}
+
+.treks-load-more-button:hover {
+  background: #ff7d4d;
+}
+
+.treks-load-more-button.is-less {
+  background: #ffffff;
+  color: #9a3412;
+  animation: none;
+}
+
+.treks-load-more-button.is-less:hover {
+  background: rgba(255, 107, 53, 0.10);
+}
+
+.treks-load-more-icon {
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  animation: treksIconWalk 1.1s ease-in-out infinite;
+}
+
+.treks-load-more-icon svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.treks-load-more-button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+  animation: treksLoadMoreShine 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes treksIconWalk {
+  0% { transform: translateX(0) translateY(0); }
+  50% { transform: translateX(3px) translateY(-1px); }
+  100% { transform: translateX(0) translateY(0); }
+}
+
+@keyframes treksLoadMorePulse {
+  0%, 100% { box-shadow: 0 10px 24px rgba(255, 107, 53, 0.22); }
+  50% { box-shadow: 0 14px 30px rgba(255, 107, 53, 0.32); }
+}
+
+@keyframes treksLoadMoreShine {
+  0%, 65% { transform: translateX(-120%); opacity: 0; }
+  75% { opacity: 1; }
+  100% { transform: translateX(120%); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .treks-load-more-button,
+  .treks-load-more-icon,
+  .treks-load-more-button::after {
+    animation: none !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .treks {
+    padding: 3rem 1.5rem;
+  }
+
+  .treks-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .treks-arrows {
+    align-self: flex-end;
+  }
+
+  .treks-slider .trek-card {
+    flex: 0 0 calc((100% - 1.25rem) / 2);
+    min-width: 280px;
+  }
+
+  .treks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .treks {
+    padding: 2rem 1rem;
+  }
+
+  .treks-title {
+    font-size: 1.6rem;
+  }
+
+  .treks-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .treks-slider .trek-card {
+    flex: 0 0 100%;
+    /* Avoid 100vw overflow (scrollbar width) causing page shift */
+    min-width: 100%;
+  }
+
+  .treks-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .treks-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .treks-arrow-icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+

@@ -1,0 +1,122 @@
+.ihd-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(900px 420px at 20% 10%, rgba(6, 182, 212, 0.18), transparent 55%),
+    radial-gradient(900px 420px at 80% 0%, rgba(139, 92, 246, 0.18), transparent 55%),
+    linear-gradient(180deg, rgba(15, 23, 42, 0.58), rgba(15, 23, 42, 0.42));
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: opacity 360ms ease, transform 360ms ease;
+  opacity: 1;
+  transform: translateZ(0);
+}
+
+.ihd-loader--hide {
+  opacity: 0;
+  transform: scale(1.015);
+  pointer-events: none;
+}
+
+.ihd-loader__card {
+  width: min(440px, 100%);
+  border-radius: 18px;
+  padding: 22px 18px 18px;
+  /* Slightly tinted card so white GIF backgrounds don't blend in */
+  background:
+    radial-gradient(600px 220px at 20% 0%, rgba(6, 182, 212, 0.12), transparent 55%),
+    radial-gradient(600px 220px at 80% 0%, rgba(139, 92, 246, 0.12), transparent 55%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(248, 250, 252, 0.92));
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow:
+    0 28px 72px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(0, 0, 0, 0.06) inset;
+  text-align: center;
+}
+
+.ihd-loader__gifWrap {
+  width: fit-content;
+  margin: 0 auto 10px;
+  padding: 14px;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 30% 30%, rgba(6, 182, 212, 0.22), transparent 55%),
+    radial-gradient(circle at 70% 70%, rgba(139, 92, 246, 0.22), transparent 55%),
+    rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow:
+    0 16px 34px rgba(0, 0, 0, 0.14),
+    0 0 0 1px rgba(255, 255, 255, 0.7) inset;
+}
+
+.ihd-loader__gif {
+  /* Keep GIF small (never full-screen) and avoid distortion */
+  width: min(140px, 42vw) !important;
+  max-width: 160px;
+  height: auto !important;
+  max-height: 160px;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+  filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.22));
+}
+
+.ihd-loader__title {
+  font-weight: 900;
+  letter-spacing: 0.2px;
+  font-size: 18px;
+  color: #0f172a;
+  line-height: 1.15;
+}
+
+.ihd-loader__subtitle {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: rgba(15, 23, 42, 0.72);
+}
+
+.ihd-loader__bar {
+  position: relative;
+  margin: 14px auto 0;
+  height: 10px;
+  width: min(320px, 100%);
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(15, 23, 42, 0.08);
+}
+
+.ihd-loader__bar::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.75), rgba(139, 92, 246, 0.75), transparent);
+  transform: translateX(-70%);
+  animation: ihd-loader-scan 900ms ease-in-out infinite;
+}
+
+@keyframes ihd-loader-scan {
+  0% {
+    transform: translateX(-70%);
+  }
+  100% {
+    transform: translateX(70%);
+  }
+}
+
+body.ihd-page--loading {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ihd-loader,
+  .ihd-loader__bar::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
